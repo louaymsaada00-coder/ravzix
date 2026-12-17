@@ -5,7 +5,7 @@ set(CMAKE_CXX_STANDARD 17)
 include(FetchContent)
 FetchContent_Declare(imgui
     GIT_REPOSITORY https://github.com/ocornut/imgui.git
-    GIT_TAG v1.90.0)
+    GIT_TAG v1.90)
 FetchContent_MakeAvailable(imgui)
 
 add_executable("RAVZIX CHEATS" WIN32 main.cpp)
